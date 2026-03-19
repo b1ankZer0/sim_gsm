@@ -1,0 +1,17 @@
+{
+  "name": "sim",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "serialport": "^13.0.0",
+    "serialport-gsm": "^4.0.1"
+  }
+}
